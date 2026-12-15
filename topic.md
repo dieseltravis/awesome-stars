@@ -164,6 +164,7 @@
 - [react-native](#react-native)
 - [reactjs](#reactjs)
 - [rest-api](#rest-api)
+- [reverse-engineering](#reverse-engineering)
 - [robotics](#robotics)
 - [ruby](#ruby)
 - [rust](#rust)
@@ -301,6 +302,7 @@
 
 ## aspnet 
 
+- [offseq/nemesiis-check](https://github.com/offseq/nemesiis-check) - NemesIIS (CVE-2026-142748) exposure and detection toolkit: host patch check, external ASP.NET Framework scanner, IIS/HTTPERR log hunter, Sentinel and Splunk queries.
 - [Taritsyn/WebMarkupMin](https://github.com/Taritsyn/WebMarkupMin) - The Web Markup Minifier (abbreviated WebMarkupMin) - a .NET library that contains a set of markup minifiers. The objective of this project is to improve the performance of web applications by reducing
 
 ## automation 
@@ -545,6 +547,7 @@
 
 ## data-visualization 
 
+- [amcharts/amcharts5](https://github.com/amcharts/amcharts5) - JavaScript and TypeScript charts and maps: XY, pie, map, stock, Gantt, hierarchy, flow, radar and timeline charts, on canvas or as SVG
 - [reflex-dev/reflex](https://github.com/reflex-dev/reflex) - 🕸️ Web apps in pure Python 🐍
 
 ## design 
@@ -553,7 +556,7 @@
 - [meshtastic/design](https://github.com/meshtastic/design) - Visual communication of the meshtastic project
 - [simple-icons/simple-icons](https://github.com/simple-icons/simple-icons) - SVG icons for popular brands
 - [oxalorg/sakura](https://github.com/oxalorg/sakura) - :cherry_blossom: a minimal css framework/theme.
-- [IBM/css-gridish](https://github.com/IBM/css-gridish) - Automatically build your grid design’s CSS Grid code, CSS Flexbox fallback code, Sketch artboards, and Chrome extension.
+- [IBM-Labs/css-gridish](https://github.com/IBM-Labs/css-gridish) - Automatically build your grid design’s CSS Grid code, CSS Flexbox fallback code, Sketch artboards, and Chrome extension.
 
 ## developer-tools 
 
@@ -1009,6 +1012,7 @@
 
 ## javascript 
 
+- [amcharts/amcharts5](https://github.com/amcharts/amcharts5) - JavaScript and TypeScript charts and maps: XY, pie, map, stock, Gantt, hierarchy, flow, radar and timeline charts, on canvas or as SVG
 - [svg/svgo](https://github.com/svg/svgo) - SVG Optimizer for Node.js and CLI. ⚙️
 - [zulip/zulip](https://github.com/zulip/zulip) - Zulip server and web application. Open-source team chat that helps teams stay productive and focused.
 - [thelounge/thelounge](https://github.com/thelounge/thelounge) - 💬  ‎ Modern, responsive, cross-platform, self-hosted web IRC client
@@ -1329,7 +1333,6 @@
 - [Michael-Manning/E-Paper-Climate-Logger](https://github.com/Michael-Manning/E-Paper-Climate-Logger) - Firmware, PCB, and enclosure for the Weathergotchi E-Paper climate logger.
 - [NSM-Barii/flock-back](https://github.com/NSM-Barii/flock-back) - Wardriving tool for finding Flock Cameras.
 - [bruceblay/mcp-2000](https://github.com/bruceblay/mcp-2000) - Browser sampler inspired by the MPC 2000XL — prompt-to-pad audio generation
-- [amcharts/amcharts5](https://github.com/amcharts/amcharts5) - The newest, fastest, and most advanced amCharts charting library for JavaScript and TypeScript apps.
 - [keithamus/css-minify-tests](https://github.com/keithamus/css-minify-tests) - A correctness test suite for CSS minifiers.
 - [RealDeco/SendspinZero](https://github.com/RealDeco/SendspinZero) - Sendspin Audio Receiver for your Stereo/Amplifier
 - [anomalyco/opencode](https://github.com/anomalyco/opencode) - The open source coding agent.
@@ -2039,6 +2042,7 @@
 
 ## powershell 
 
+- [offseq/nemesiis-check](https://github.com/offseq/nemesiis-check) - NemesIIS (CVE-2026-142748) exposure and detection toolkit: host patch check, external ASP.NET Framework scanner, IIS/HTTPERR log hunter, Sentinel and Splunk queries.
 - [Raphire/Win11Debloat](https://github.com/Raphire/Win11Debloat) - A simple, lightweight PowerShell script that allows you to remove pre-installed apps, disable telemetry, as well as perform various other changes to declutter and customize your Windows experience. Wi
 - [massgravel/Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts) - Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troubleshooting.
 - [asdf-vm/asdf](https://github.com/asdf-vm/asdf) - Extendable version manager with support for Ruby, Node.js, Elixir, Erlang & more
@@ -2088,6 +2092,7 @@
 
 ## python 
 
+- [offseq/nemesiis-check](https://github.com/offseq/nemesiis-check) - NemesIIS (CVE-2026-142748) exposure and detection toolkit: host patch check, external ASP.NET Framework scanner, IIS/HTTPERR log hunter, Sentinel and Splunk queries.
 - [fail2ban/fail2ban](https://github.com/fail2ban/fail2ban) - Daemon to ban hosts that cause multiple authentication errors
 - [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) - f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.
 - [arnegiacomo/fugleramme](https://github.com/arnegiacomo/fugleramme) - Bird frame for Raspberry Pi or your homelab - real-time bird detection by audio, fully local AI, rendered as real, hand-cut 1800s bird illustrations. On an e-ink panel, a TV, or any screen.
@@ -2186,6 +2191,10 @@
 ## rest-api 
 
 - [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch) - Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia
+
+## reverse-engineering 
+
+- [youxufkhan/carozerra](https://github.com/youxufkhan/carozerra) - Decode forgotten Pioneer car-stereo .lkd animations and watch them glow again — live in your browser or as a Linux desktop visualizer.
 
 ## robotics 
 
@@ -2338,6 +2347,7 @@
 ## typescript 
 
 - [RackulaLives/Rackula](https://github.com/RackulaLives/Rackula) - rack layout designer
+- [amcharts/amcharts5](https://github.com/amcharts/amcharts5) - JavaScript and TypeScript charts and maps: XY, pie, map, stock, Gantt, hierarchy, flow, radar and timeline charts, on canvas or as SVG
 - [Pokled/nodyx](https://github.com/Pokled/nodyx) - Self-hosted community platform: Forum + Chat + Voice + P2P + Whiteboard + Homepage Builder. One server, one community, forever. AGPL-3.0.
 - [obbyworld/obby](https://github.com/obbyworld/obby) - Modern IRC Client for the web, desktop and mobile.
 - [meshtastic/network-management-client](https://github.com/meshtastic/network-management-client) - A Meshtastic desktop client, allowing simple, offline deployment and administration of an ad-hoc mesh communication network. Built in Rust and TypeScript.
