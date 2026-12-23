@@ -646,7 +646,7 @@
 - [mishoo/UglifyJS](https://github.com/mishoo/UglifyJS) - JavaScript parser / mangler / compressor / beautifier toolkit
 - [css/csso](https://github.com/css/csso) - CSS minifier with structural optimizations
 - [jsha/blocktogether](https://github.com/jsha/blocktogether) - Share your blocks and subscribe to others'
-- [yarnpkg/yarn](https://github.com/yarnpkg/yarn) - The 1.x line is frozen - features and bugfixes now happen on https://github.com/yarnpkg/berry
+- [yarnpkg/yarn](https://github.com/yarnpkg/yarn) - The 1.x line is frozen - features and bugfixes now happen on https://github.com/yarnpkg/zpm
 - [ofbusiness/yoda-search](https://github.com/ofbusiness/yoda-search) - Slack search bot. Because saving 7$ per user per month matters.
 - [rollup/rollup](https://github.com/rollup/rollup) - Next-generation ES module bundler
 - [node-inspector/node-inspector](https://github.com/node-inspector/node-inspector) - Node.js debugger based on Blink Developer Tools
