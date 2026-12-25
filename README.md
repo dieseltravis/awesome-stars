@@ -443,6 +443,7 @@
 - [mrwiora/NAMEinator](https://github.com/mrwiora/NAMEinator) - NAMEinator DNS Benchmark tool (namebench successor)
 - [keybase/client](https://github.com/keybase/client) - Keybase Go Library, Client, Service, OS X, iOS, Android, Electron
 - [google/namebench](https://github.com/google/namebench) - namebench
+- [hound-search/hound](https://github.com/hound-search/hound) - Lightning fast code searching made easy
 
 ## HTML 
 
@@ -676,7 +677,6 @@
 - [hhroc/yellr-server](https://github.com/hhroc/yellr-server) - Server for yellr project
 - [MithrilJS/mithril.js](https://github.com/MithrilJS/mithril.js) - A JavaScript Framework for Building Brilliant Applications
 - [alexgorbatchev/jquery-textext](https://github.com/alexgorbatchev/jquery-textext) - A super awesome, customizable text input supporting tags, autocomplete, ajax and other goodness in a crazy cool a-la cart way.
-- [hound-search/hound](https://github.com/hound-search/hound) - Lightning fast code searching made easy
 - [seafoam6/wilhelm-js](https://github.com/seafoam6/wilhelm-js) - Is responsive design sometimes painful? Now the world can hear your pain!
 - [FortAwesome/Font-Awesome](https://github.com/FortAwesome/Font-Awesome) - The iconic SVG, font, and CSS toolkit
 - [nervgh/angular-file-upload](https://github.com/nervgh/angular-file-upload) - [ALMOST NOT MAINTAINED] Angular File Upload is a module for the AngularJS framework
@@ -960,7 +960,7 @@
 ## PowerShell 
 
 - [SpotX-Official/SpotX](https://github.com/SpotX-Official/SpotX) - SpotX patcher used for patching the desktop version of Spotify
-- [Raphire/Win11Debloat](https://github.com/Raphire/Win11Debloat) - A simple, lightweight PowerShell script that allows you to remove pre-installed apps, disable telemetry, as well as perform various other changes to declutter and customize your Windows experience. Wi
+- [Raphire/Win11Debloat](https://github.com/Raphire/Win11Debloat) - A lightweight, easy-to-use PowerShell script that helps you declutter and customize Windows 10 and 11. Remove preinstalled apps, disable telemetry, get rid of ads and suggestions, and much more.
 - [jabberzac/gobsprogram](https://github.com/jabberzac/gobsprogram) - Gob's Program? Y/N
 - [ChrisTitusTech/winutil](https://github.com/ChrisTitusTech/winutil) - Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates
 - [techthoughts2/Catesta](https://github.com/techthoughts2/Catesta) - Catesta is a PowerShell module and vault project generator. It uses templates to rapidly scaffold test and build integration for a variety of CI/CD platforms.
@@ -1206,6 +1206,7 @@
 
 ## Shell 
 
+- [hassio-addons/app-ssh](https://github.com/hassio-addons/app-ssh) - Advanced SSH & Web Terminal - Home Assistant Community Apps
 - [paultyng/skill-issue](https://github.com/paultyng/skill-issue) - Personal Claude Code / Cursor agent skills, rules, and config
 - [datapartyjs/walk-without-rhythm](https://github.com/datapartyjs/walk-without-rhythm) - A tool to check your repos for signs of NPM supply chain attack using BASH
 - [astrovm/amyos](https://github.com/astrovm/amyos) - Custom Debian and Fedora images
