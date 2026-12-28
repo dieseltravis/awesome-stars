@@ -182,6 +182,7 @@
 - [terminal](#terminal)
 - [termux](#termux)
 - [testing](#testing)
+- [tiktok](#tiktok)
 - [trading](#trading)
 - [tui](#tui)
 - [twitter](#twitter)
@@ -1316,7 +1317,6 @@
 ## others 
 
 - [0xC0000054/pdn-webp](https://github.com/0xC0000054/pdn-webp) - A Paint.NET filetype plugin that loads and saves WebP images.
-- [okdargy/fxTikTok](https://github.com/okdargy/fxTikTok) - Fix stale and unresponsive TikTok embeds on Discord with just s/i/n
 - [FileSherlock/k15](https://github.com/FileSherlock/k15) - A folder of static files as a bootable x86-64 HTTPS server of a few KB. Serves https://15kb.org/
 - [jasoncoon/fibonacci64-one-inch](https://github.com/jasoncoon/fibonacci64-one-inch) - Demo Arduino firmware for One Inch Fibonacci64
 - [richstokes/meshtastic_terminal](https://github.com/richstokes/meshtastic_terminal) - 📡  A terminal interface for Meshtastic
@@ -2338,6 +2338,10 @@
 - [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch) - Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia
 - [postmanlabs/httpbin](https://github.com/postmanlabs/httpbin) - HTTP Request & Response Service, written in Python + Flask.
 - [qunitjs/qunit](https://github.com/qunitjs/qunit) - 🔮 An easy-to-use JavaScript unit testing framework.
+
+## tiktok 
+
+- [okdargy/fxTikTok](https://github.com/okdargy/fxTikTok) - Fix stale and unresponsive TikTok embeds on Discord with just s/i/n
 
 ## trading 
 
