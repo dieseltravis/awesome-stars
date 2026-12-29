@@ -1206,6 +1206,7 @@
 
 ## Shell 
 
+- [erindatkinson/emoji](https://github.com/erindatkinson/emoji) - A collection of emoji from various slacks and the script to download them.
 - [hassio-addons/app-ssh](https://github.com/hassio-addons/app-ssh) - Advanced SSH & Web Terminal - Home Assistant Community Apps
 - [paultyng/skill-issue](https://github.com/paultyng/skill-issue) - Personal Claude Code / Cursor agent skills, rules, and config
 - [datapartyjs/walk-without-rhythm](https://github.com/datapartyjs/walk-without-rhythm) - A tool to check your repos for signs of NPM supply chain attack using BASH
