@@ -1263,6 +1263,7 @@
 
 ## TypeScript 
 
+- [therzka/absinthe-minded](https://github.com/therzka/absinthe-minded) - A home bar app that suggests cocktails you can make from what you have. Search by flavor, track your bar inventory, scale recipes and save favorites.
 - [okdargy/fxTikTok](https://github.com/okdargy/fxTikTok) - Fix stale and unresponsive TikTok embeds on Discord with just s/i/n
 - [bramble-sh/bramble](https://github.com/bramble-sh/bramble) - Local-first password manager with direct device-to-device sync
 - [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec) - Spec-driven development (SDD) for AI coding assistants.
