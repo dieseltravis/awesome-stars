@@ -1318,6 +1318,7 @@
 
 ## others 
 
+- [therzka/absinthe-minded](https://github.com/therzka/absinthe-minded) - A home bar app that suggests cocktails you can make from what you have. Search by flavor, track your bar inventory, scale recipes and save favorites.
 - [0xC0000054/pdn-webp](https://github.com/0xC0000054/pdn-webp) - A Paint.NET filetype plugin that loads and saves WebP images.
 - [FileSherlock/k15](https://github.com/FileSherlock/k15) - A folder of static files as a bootable x86-64 HTTPS server of a few KB. Serves https://15kb.org/
 - [jasoncoon/fibonacci64-one-inch](https://github.com/jasoncoon/fibonacci64-one-inch) - Demo Arduino firmware for One Inch Fibonacci64
